@@ -2,7 +2,7 @@
 
 This is a [Bad Voltage](http://www.badvoltage.org) audio podcast client app for [SailfishOS](http://www.sailfishos.org).
 
-This is the very first app I ever published, so there are some bugs for sure, if you found one, please contact me.
+This is the very first app I ever published, so there are some bugs for sure, if you found one, please [report](https://github.com/scharel/harbour-badvoltage/issues).
 
 ## Current Features
 * Listing available Episodes from [RSS](http://www.badvoltage.org/feed/mp3/)
