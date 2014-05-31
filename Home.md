@@ -10,8 +10,6 @@ This is the very first app I ever published, so there are some bugs for sure, if
 * Mark episodes as seen
 * Stream episode from internet
 * Download episode for offline listening
-* Automatically switch to local file when download finished
-* Continue episode playback from last position
 * Cover actions to resume/pause playback and reload rss
 * Shortcut to the [Bad Voltage Community Page](http://community.badvoltage.org/)
 
