@@ -1,8 +1,8 @@
 # Screenshots
 
-![Icon](https://dl.dropboxusercontent.com/sh/72r4bpz0w4ej8n4/AAB0dMoPNckygLoZ5an0tXAya/Icon.png)
+![Harbour](https://www.scharel.name/harbour/badvoltage/img/StoreImage.png)
+![Icon](https://www.scharel.name/harbour/badvoltage/img/harbour-badvoltage.png)
 
-![Playback](https://dl.dropboxusercontent.com/sh/72r4bpz0w4ej8n4/AABQJ2IChkYGvmUNEyiOslTxa/Playback.jpg)
-![About](https://dl.dropboxusercontent.com/sh/72r4bpz0w4ej8n4/AAB-wsEwLFcR_b6OYgo0Tt-Ca/About.jpg)
-![Cover](https://dl.dropboxusercontent.com/sh/72r4bpz0w4ej8n4/AADJL162LyG8QFNguesLBVPja/Cover.jpg)
-![Download](https://dl.dropboxusercontent.com/sh/72r4bpz0w4ej8n4/AABsxFp2A60jb4wQYVzLzG7-a/Download.jpg)
+![FeedPage](https://www.scharel.name/harbour/badvoltage/img/Screenshot_20180319_007.png)
+![ContextMenu](https://www.scharel.name/harbour/badvoltage/img/Screenshot_20180319_009.png)
+![EpisodePage](https://www.scharel.name/harbour/badvoltage/img/Screenshot_20180319_008.png)
